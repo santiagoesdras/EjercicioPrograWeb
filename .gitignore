@@ -1,0 +1,14 @@
+# dependencias (NUNCA se suben; se regeneran con `npm install`)
+node_modules
+dist
+dist-ssr
+.vite
+
+# logs
+npm-debug.log*
+*.local
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
